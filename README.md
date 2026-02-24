@@ -5,7 +5,7 @@ Front-End Developer focused on building web software in a clear and structured w
 ## 🛠️ Technologies
 JavaScript · TypeScript · React · HTML · CSS · Git
 
-## 🚀 Currently working on [Accesit Inclusivo](https://www.acctua.eu/)
+#### 🚀 Currently working on [Accesit Inclusivo](https://www.acctua.eu/)
 <!--
 **sfchirila/sfchirila** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
