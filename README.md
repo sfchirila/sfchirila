@@ -1,11 +1,11 @@
 ## Hi there 👋  I'm Simion Felician Chirila
 
-Front-End Developer focused on building web software in a clear and structured way.
+Developer focused on building web software in a clear and structured way.
 
 ## 🛠️ Technologies
 JavaScript · TypeScript · React · HTML · CSS · Git
 
-#### 🚀 Currently working on [Accesit Inclusivo](https://www.acctua.eu/)
+#### 🚀 Currently working on [Cumulus City SL](https://www.linkedin.com/company/cumulus-city-sl/posts/?feedView=all)
 <!--
 **sfchirila/sfchirila** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
