@@ -3,7 +3,7 @@
 Developer focused on building web software in a clear and structured way.
 
 ## 🛠️ Technologies
-JavaScript · TypeScript · React · HTML · CSS · Git
+JavaScript · TypeScript · React · HTML · CSS · Git · Nest · Docker · Claude
 
 #### 🚀 Currently working on [Cumulus City SL](https://www.linkedin.com/company/cumulus-city-sl/posts/?feedView=all)
 <!--
